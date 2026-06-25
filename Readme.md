@@ -35,7 +35,7 @@ The project focuses on analyzing business data and creating meaningful visualiza
 
 Business analysis dashboard developed to address the first business requirement.
 
-![Ques 1 Dashboard](Images/Ques_1_Dashboard.png)
+![Ques 1 Dashboard](Ques_1_Dashboard.png)
 
 ---
 
@@ -43,7 +43,7 @@ Business analysis dashboard developed to address the first business requirement.
 
 Business analysis dashboard developed to address the second business requirement.
 
-![Ques 2 Dashboard](Images/Ques_2_Dashboard.png)
+![Ques 2 Dashboard](Ques_2_Dashboard.png)
 
 ---
 
@@ -51,7 +51,7 @@ Business analysis dashboard developed to address the second business requirement
 
 Business analysis dashboard developed to address the third business requirement.
 
-![Ques 3 Dashboard](Images/Ques_3_Dashboard.png)
+![Ques 3 Dashboard](Ques_3_Dashboard.png)
 
 ---
 
@@ -59,7 +59,7 @@ Business analysis dashboard developed to address the third business requirement.
 
 Business analysis dashboard developed to address the fourth business requirement.
 
-![Ques 4 Dashboard](Images/Ques_4_Dashboard.png)
+![Ques 4 Dashboard](Ques_4_Dashboard.png)
 
 ---
 
